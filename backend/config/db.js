@@ -1,9 +1,14 @@
 import mongoose from "mongoose";
+import dotenv from "dotenv"
 
+dotenv.config();
 export const connectDB = async () => {
   await mongoose
     .connect(
-      "mongodb+srv://suryaprakash:1022005@cluster0.ahcqxjf.mongodb.net/food-del"
+      process.env.MONGODB_USERId,{
+        useNewUrlParser: true,
+        useUnifiedTopology : true,
+      }
     )
     .then(() => console.log("DB connected"));
 };
