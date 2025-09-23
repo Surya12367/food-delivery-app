@@ -5,7 +5,8 @@ dotenv.config();
 export const connectDB = async () => {
   await mongoose
     .connect(
-      process.env.MONGODB_USERId,{
+      process.env.MONGO_URI
+,{
         useNewUrlParser: true,
         useUnifiedTopology : true,
       }

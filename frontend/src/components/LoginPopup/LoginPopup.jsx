@@ -5,7 +5,7 @@ import { StoreContext } from "../../context/StoreContext";
 import axios from "axios";
 
 const LoginPopup = ({ setShowLogin }) => {
-  const { url, setToken, Token } = useContext(StoreContext);
+  const { url, setToken, token } = useContext(StoreContext);
 
   const [currentState, setCurrentState] = useState("Sign Up");
   const [data, setData] = useState({
